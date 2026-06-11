@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Edit Laporan — Campus Lost & Found</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body><nav class="nav">
+  <div class="container nav__inner">
+    <a href="dashboard.html" class="brand"><span class="logo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><polygon points="16 8 14 14 8 16 10 10 16 8"/></svg></span> Campus Lost &amp; Found</a>
+    <div class="nav__links">
+      <a href="dashboard.html" class="nav__link">Dashboard</a>
+      <a href="profile.html" class="nav__link">Profil Saya <span class="nav__notif">1</span></a>
+      <div class="nav__user"><span class="hello">Halo, <strong style="color:var(--green-900)">Rafi Pratama</strong></span>
+        <span class="avatar">RP</span></div>
+      <a href="index.html" class="nav__link" title="Keluar" style="padding:8px 10px;"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="m16 17 5-5-5-5"/><path d="M21 12H9"/></svg></a>
+    </div>
+  </div>
+</nav>
+<main class="container">
+<div style="max-width:560px;margin:30px auto">
+  <a href="profile.html" class="btn btn-ghost btn-sm">← Kembali ke profil</a>
+  <div class="panel" style="margin-top:16px">
+    <h3 style="font-size:1.3rem;margin-bottom:18px">Ubah Laporan</h3>
+    <form class="demo-form" data-msg="Perubahan disimpan (demo).">
+      <div class="field"><label class="label">Jenis laporan</label>
+        <div class="seg">
+          <label><input type="radio" name="rt"><span class="opt">Hilang</span></label>
+          <label><input type="radio" name="rt" checked><span class="opt">Ditemukan</span></label>
+        </div></div>
+      <div class="field"><label class="label">Kategori</label><select class="select"><option selected>Elektronik</option><option>Dokumen & Kartu</option><option>Kunci</option><option>Dompet & Tas</option><option>Pakaian</option><option>Botol & Tumbler</option><option>Alat Tulis</option><option>Lainnya</option></select></div>
+      <div class="field"><label class="label">Nama barang</label><input class="input" type="text" value="iPhone 13 warna biru"></div>
+      <div class="field"><label class="label">Deskripsi</label><textarea class="textarea">Ditemukan dalam keadaan layar terkunci, ada stiker kucing di belakang.</textarea></div>
+      <div class="field"><label class="label">Lokasi</label><input class="input" type="text" value="Perpustakaan Lt. 2"></div>
+      <div class="field"><label class="label">Status</label><select class="select"><option selected>Terbuka</option><option>Selesai</option></select></div>
+      <div class="modal__foot"><a href="profile.html" class="btn btn-ghost">Batal</a>
+        <button class="btn btn-primary" type="submit">Simpan perubahan</button></div>
+    </form>
+  </div>
+</div></main>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

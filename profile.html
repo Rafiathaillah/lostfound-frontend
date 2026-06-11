@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Profil Saya — Campus Lost & Found</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body><nav class="nav">
+  <div class="container nav__inner">
+    <a href="dashboard.html" class="brand"><span class="logo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><polygon points="16 8 14 14 8 16 10 10 16 8"/></svg></span> Campus Lost &amp; Found</a>
+    <div class="nav__links">
+      <a href="dashboard.html" class="nav__link">Dashboard</a>
+      <a href="profile.html" class="nav__link active">Profil Saya <span class="nav__notif">1</span></a>
+      <div class="nav__user"><span class="hello">Halo, <strong style="color:var(--green-900)">Rafi Pratama</strong></span>
+        <span class="avatar">RP</span></div>
+      <a href="index.html" class="nav__link" title="Keluar" style="padding:8px 10px;"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="m16 17 5-5-5-5"/><path d="M21 12H9"/></svg></a>
+    </div>
+  </div>
+</nav>
+<main class="container">
+<div class="profile-head"><span class="avatar">RP</span>
+  <div><h2>Rafi Pratama</h2><p class="sub">Kelola laporan dan klaim barangmu di sini.</p></div></div>
+<div class="tabs">
+  <button class="tab active" data-tab="posts"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m21 8-9-5-9 5v8l9 5 9-5Z"/><path d="m3 8 9 5 9-5M12 13v8"/></svg> Postingan Saya <span class="count">3</span></button>
+  <button class="tab" data-tab="claims"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7v5l9 9 7-7-9-9H3Z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg> Klaim Saya <span class="count">1</span></button>
+  <button class="tab" data-tab="incoming" id="incomingTab"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-6l-2 3h-4l-2-3H2"/><path d="M5 5h14l3 7v6a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-6Z"/></svg> Klaim Masuk <span class="count alert">1</span></button>
+</div>
+<section class="tab-panel active" id="tab-posts"><div class="list-row">
+  <div class="lr-main"><img class="lr-thumb" src="uploads/iphone13.jpg" alt="" onerror="this.onerror=null;this.src='assets/img/default.svg';">
+    <div style="min-width:0"><h4><a href="detail.html">iPhone 13 warna biru</a></h4>
+      <div class="lr-meta"><span class="badge badge-found">Ditemukan</span><span class="badge badge-pending">Terbuka</span><span>Elektronik</span><span>· 2 jam lalu</span><span class="badge badge-process">1 klaim menunggu</span></div></div></div>
+  <div class="lr-actions"><a href="edit.html" class="btn btn-soft btn-sm">Edit</a>
+      <form class="demo-form" data-msg="Laporan dihapus (demo)." style="display:inline"><button class="btn btn-danger btn-sm" type="submit">Hapus</button></form></div>
+</div><div class="list-row">
+  <div class="lr-main"><img class="lr-thumb" src="uploads/key.jpg" alt="" onerror="this.onerror=null;this.src='assets/img/default.svg';">
+    <div style="min-width:0"><h4><a href="detail.html">Kunci motor Honda</a></h4>
+      <div class="lr-meta"><span class="badge badge-found">Ditemukan</span><span class="badge badge-process">Proses klaim</span><span>Kunci</span><span>· kemarin</span></div></div></div>
+  <div class="lr-actions"><a href="edit.html" class="btn btn-soft btn-sm">Edit</a>
+      <form class="demo-form" data-msg="Laporan dihapus (demo)." style="display:inline"><button class="btn btn-danger btn-sm" type="submit">Hapus</button></form></div>
+</div><div class="list-row">
+  <div class="lr-main"><img class="lr-thumb" src="uploads/default.jpg" alt="" onerror="this.onerror=null;this.src='assets/img/default.svg';">
+    <div style="min-width:0"><h4><a href="detail.html">Payung lipat hitam</a></h4>
+      <div class="lr-meta"><span class="badge badge-found">Ditemukan</span><span class="badge badge-pending">Terbuka</span><span>Lainnya</span><span>· 4 hari lalu</span></div></div></div>
+  <div class="lr-actions"><a href="edit.html" class="btn btn-soft btn-sm">Edit</a>
+      <form class="demo-form" data-msg="Laporan dihapus (demo)." style="display:inline"><button class="btn btn-danger btn-sm" type="submit">Hapus</button></form></div>
+</div></section>
+<section class="tab-panel" id="tab-claims"><div class="list-row">
+  <div class="lr-main"><img class="lr-thumb" src="uploads/tumbler.jpg" alt="" onerror="this.onerror=null;this.src='assets/img/default.svg';">
+    <div style="min-width:0"><h4><a href="detail.html">Tumbler hijau (Cactus LOVE)</a></h4>
+      <div class="lr-meta"><span class="badge badge-verified">Terverifikasi</span><span>· diajukan 2 hari lalu</span></div><p class="text-muted" style="font-size:.82rem;margin-top:6px">Bukti: Ada motif kaktus & tali putih, biasa saya bawa ke lab.</p></div></div>
+  
+</div></section>
+<section class="tab-panel" id="tab-incoming"><div class="list-row">
+  <div class="lr-main"><img class="lr-thumb" src="uploads/iphone13.jpg" alt="" onerror="this.onerror=null;this.src='assets/img/default.svg';">
+    <div style="min-width:0"><h4><a href="detail.html">iPhone 13 warna biru</a></h4>
+      <div class="lr-meta"><span>Diklaim oleh <strong style="color:var(--green-900)">Dava Saputra</strong> (2021001235)</span><span>· 1 jam lalu</span><span class="badge badge-pending">Menunggu verifikasi</span></div><p class="text-muted" style="font-size:.82rem;margin-top:6px">Bukti: Ada stiker kucing di belakang, foto lama tersimpan di galeri saya.</p></div></div>
+  <div class="lr-actions">
+       <form class="demo-form" data-msg="Klaim diterima (demo). Laporan jadi 'Selesai'." style="display:inline"><button class="btn btn-primary btn-sm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Terima</button></form>
+       <form class="demo-form" data-msg="Klaim ditolak (demo)." style="display:inline"><button class="btn btn-danger btn-sm">Tolak</button></form>
+     </div>
+</div></section></main>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

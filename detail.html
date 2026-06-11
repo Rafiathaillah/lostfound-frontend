@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Detail Laporan — Campus Lost & Found</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body><nav class="nav">
+  <div class="container nav__inner">
+    <a href="dashboard.html" class="brand"><span class="logo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><polygon points="16 8 14 14 8 16 10 10 16 8"/></svg></span> Campus Lost &amp; Found</a>
+    <div class="nav__links">
+      <a href="dashboard.html" class="nav__link">Dashboard</a>
+      <a href="profile.html" class="nav__link">Profil Saya <span class="nav__notif">1</span></a>
+      <div class="nav__user"><span class="hello">Halo, <strong style="color:var(--green-900)">Rafi Pratama</strong></span>
+        <span class="avatar">RP</span></div>
+      <a href="index.html" class="nav__link" title="Keluar" style="padding:8px 10px;"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="m16 17 5-5-5-5"/><path d="M21 12H9"/></svg></a>
+    </div>
+  </div>
+</nav>
+<main class="container">
+<div style="margin-top:24px"><a href="dashboard.html" class="btn btn-ghost btn-sm">← Kembali ke dashboard</a></div>
+<div class="detail">
+  <div><div class="detail__img"><img src="uploads/iphone13.jpg" alt="iPhone 13 warna biru" onerror="this.onerror=null;this.src='assets/img/default.svg';"></div></div>
+  <div>
+    <div class="flex gap-8 items-center" style="margin-bottom:12px"><span class="badge badge-found">Ditemukan</span><span class="badge badge-pending">Terbuka</span><span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M11 18h2"/></svg> Elektronik</span></div>
+    <h2 style="font-size:1.8rem">iPhone 13 warna biru</h2>
+    <p class="text-muted" style="margin:6px 0 18px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> Dilaporkan 2 jam lalu</p>
+    <div class="panel"><h3>Detail barang</h3>
+      <dl class="dl"><dt>Deskripsi</dt><dd>Ditemukan dalam keadaan layar terkunci, ada stiker kucing di belakang.</dd><dt>Lokasi</dt><dd>Perpustakaan Lt. 2</dd><dt>Pelapor</dt><dd>Rafi Pratama</dd></dl>
+    </div>
+    <div class="panel"><h3>Klaim barang ini</h3>
+      <p class="text-muted" style="font-size:.88rem;margin-bottom:14px">Jelaskan bukti kepemilikan agar pelapor bisa memverifikasi.</p>
+      <form class="demo-form" data-msg="Klaim diajukan (demo). Pada versi PHP, status laporan berubah jadi 'proses'.">
+        <div class="field"><label class="label">Bukti kepemilikan</label>
+          <textarea class="textarea" placeholder="cth. Di belakang ada stiker kucing, itu hape saya..."></textarea></div>
+        <button class="btn btn-primary btn-block" type="submit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Ajukan klaim</button>
+      </form>
+    </div>
+  </div>
+</div></main>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
